@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09",
+  "generated": "2026-12-10",
   "sources": [
     {
       "source": "manual",
@@ -24,7 +24,7 @@
     {
       "source": "Onion-Location",
       "ok": true,
-      "addresses": 16
+      "addresses": 15
     }
   ],
   "onion_location_notes": [
@@ -37,6 +37,7 @@
     "https://www.bbc.com/: no Onion-Location announced",
     "https://theintercept.com/: no Onion-Location announced",
     "https://www.privacyguides.org/: no Onion-Location announced",
+    "https://archive.org/: ConnectTimeout: HTTPSConnectionPool(host='archive.org', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='archive.org', port=443) at 0x779b043976b0>, 'Connection to archive.org timed out. (connect timeout=30)'))",
     "https://www.facebook.com/: no Onion-Location announced"
   ]
 }
